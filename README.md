@@ -89,7 +89,7 @@ Unity
 
 📧 Email: **kunjalhendre@gmail.com**
 
-🔗 LinkedIn: *(Add your LinkedIn profile URL here)*
+🔗 LinkedIn: www.linkedin.com/in/kunjal-hendre-9a1350211
 
 💻 GitHub: https://github.com/kunjalhendre-droid
 
