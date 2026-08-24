@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Kunjal Hendre</h1>
+<h1 align="center">I'm Kunjal Hendre</h1>
 
 <h3 align="center">
 B.Tech CSE (AI & Analytics) Student | AI & Machine Learning Enthusiast | Python Developer
@@ -6,15 +6,15 @@ B.Tech CSE (AI & Analytics) Student | AI & Machine Learning Enthusiast | Python 
 
 ---
 
-## 🚀 About Me
+## About Me
 
-🎓 B.Tech Computer Science Engineering (AI & Analytics)
+B.Tech Computer Science Engineering (AI & Analytics)
 
-🏫 MIT Art, Design & Technology University
+MIT Art, Design & Technology University
 
-💻 Passionate about Artificial Intelligence, Machine Learning, Data Science and Generative AI
+Passionate about Artificial Intelligence, Machine Learning, Data Science and Generative AI
 
-🌱 Currently learning
+Currently learning
 
 - Machine Learning
 - NLP
@@ -22,13 +22,13 @@ B.Tech CSE (AI & Analytics) Student | AI & Machine Learning Enthusiast | Python 
 - Git & GitHub
 - SHAP Explainability
 
-🎯 Goal
+ Goal
 
 To become an AI Engineer building intelligent applications that solve real-world problems.
 
 ---
 
-## 🛠 Tech Stack
+## Tech Stack
 
 ### Languages
 
@@ -71,64 +71,64 @@ Unity
 
 ---
 
-## 📌 Featured Projects
+## Featured Projects
 
-⭐ Fraud Detection using Machine Learning
+Fraud Detection using Machine Learning
 
-⭐ Customer Churn Prediction
+Customer Churn Prediction
 
-⭐ Sentiment Analysis using NLP
+Sentiment Analysis using NLP
 
-⭐ Disaster Response Coordination System
+Disaster Response Coordination System
 
-⭐ Wellnest – AI Wellness Platform
+Wellnest – AI Wellness Platform
 
 ---
 
-## 📫 Connect With Me
+##Connect With Me
 
-📧 Email: **kunjalhendre@gmail.com**
+Email: **kunjalhendre@gmail.com**
 
 🔗 LinkedIn: www.linkedin.com/in/kunjal-hendre-9a1350211
 
-💻 GitHub: https://github.com/kunjalhendre-droid
+🔗 GitHub: https://github.com/kunjalhendre-droid
 
 ---
 
-## 📊 GitHub Stats
+##  GitHub Stats
 
 ![Kunjal's GitHub stats](https://github-readme-stats.vercel.app/api?username=kunjalhendre-droid&show_icons=true&theme=tokyonight)
 
 ---
 
-## 💻 Most Used Languages
+## Most Used Languages
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=kunjalhendre-droid&layout=compact&theme=tokyonight)
 
 ---
 
-## 🔥 GitHub Streak
+## GitHub Streak
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=kunjalhendre-droid&theme=tokyonight)
 
 ---
 
-## 💡 Quote
+## Quote
 
 > "The best way to predict the future is to build it."
 
-⭐ Thanks for visiting my profile!
+Thanks for visiting my profile!
 <!--
 **kunjalhendre-droid/kunjalhendre-droid** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
+-  I’m currently working on ...
+-  I’m currently learning ...
+- I’m looking to collaborate on ...
+- I’m looking for help with ...
+- Ask me about ...
+- How to reach me: ...
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
